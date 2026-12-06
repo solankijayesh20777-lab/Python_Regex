@@ -1,0 +1,7 @@
+Age	Gender	Salary
+0	45	Male	40000
+1	12	Male	0
+2	54	Female	150000
+3	26	Male	30000
+4	64	Female	15000
+5	21	Female	25600
